@@ -179,7 +179,7 @@ body {
         url("../img/hero.png");
     background-size: cover;
     background-position: center right;
-    background-attachment: fixed;
+    background-attachment: scroll;
     display: flex;
     align-items: center;
     position: relative;
